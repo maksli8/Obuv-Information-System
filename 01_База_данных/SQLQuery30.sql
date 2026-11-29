@@ -1,0 +1,13 @@
+USE MyDatabase;
+GO
+
+SELECT
+    COLUMN_NAME,
+    CONSTRAINT_NAME
+FROM INFORMATION_SCHEMA.KEY_COLUMN_USAGE
+WHERE TABLE_NAME = N'Товары'
+  AND CONSTRAINT_NAME IN (
+      SELECT name
+      FROM sys.key_constraints
+      WHERE type = 'PK'
+  );

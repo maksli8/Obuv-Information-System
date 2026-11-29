@@ -1,0 +1,23 @@
+
+# Visual Studio
+.vs/
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Temporary files
+*.user
+*.suo
+*.cache
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Готовая публикация приложения
+02_Приложение/Публикация/

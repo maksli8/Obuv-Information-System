@@ -1,0 +1,197 @@
+﻿<Window x:Class="ObuvCompanyApp.ProductEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ООО «Обувь» — Товар"
+        Height="780"
+        Width="850"
+        MinHeight="650"
+        MinWidth="750"
+        WindowStartupLocation="CenterOwner"
+        Background="#FFFFFF"
+        FontFamily="Times New Roman">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0"
+                Background="#7FFF00"
+                Padding="12"
+                CornerRadius="8"
+                Margin="0,0,0,15">
+            <TextBlock x:Name="WindowTitleText"
+                       Text="Добавление товара"
+                       FontSize="24"
+                       FontWeight="Bold"/>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <Grid Margin="5">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="180"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0" Text="Артикул:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="ArticleTextBox" Grid.Row="0" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="1" Text="Наименование:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="NameTextBox" Grid.Row="1" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="2" Text="Категория:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="CategoryTextBox" Grid.Row="2" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="3" Text="Производитель:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="ManufacturerTextBox" Grid.Row="3" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="4" Text="Состав:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="CompositionTextBox" Grid.Row="4" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="5" Text="Единица измерения:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="UnitTextBox" Grid.Row="5" Grid.Column="1" Height="30" Margin="5" Text="пара"/>
+
+                <TextBlock Grid.Row="6" Text="Поставщик:" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="SupplierTextBox" Grid.Row="6" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="7" Text="Цена (руб.):" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="PriceTextBox" Grid.Row="7" Grid.Column="1" Height="30" Margin="5"/>
+
+                <TextBlock Grid.Row="8" Text="Скидка (%):" VerticalAlignment="Center" Margin="5"/>
+                <TextBox x:Name="DiscountTextBox" Grid.Row="8" Grid.Column="1" Height="30" Margin="5" Text="0"/>
+
+                <TextBlock Grid.Row="9" Text="Описание:" VerticalAlignment="Top" Margin="5"/>
+                <TextBox x:Name="DescriptionTextBox"
+                         Grid.Row="9"
+                         Grid.Column="1"
+                         Height="65"
+                         Margin="5"
+                         AcceptsReturn="True"
+                         TextWrapping="Wrap"
+                         VerticalScrollBarVisibility="Auto"/>
+
+                <TextBlock Grid.Row="10" Text="Фотография:" VerticalAlignment="Center" Margin="5"/>
+                <StackPanel Grid.Row="10" Grid.Column="1" Orientation="Horizontal" Margin="5">
+                    <TextBox x:Name="PhotoPathTextBox"
+                             Width="350"
+                             Height="30"
+                             IsReadOnly="True"/>
+                    <Button Content="Выбрать фото"
+                            Width="120"
+                            Height="30"
+                            Margin="8,0,0,0"
+                            Click="SelectPhotoButton_Click"/>
+                </StackPanel>
+
+                <TextBlock Grid.Row="11"
+                           Grid.ColumnSpan="2"
+                           Text="Остатки по размерам"
+                           FontSize="20"
+                           FontWeight="Bold"
+                           Margin="5,15,5,10"/>
+
+                <UniformGrid Grid.Row="12"
+                             Grid.ColumnSpan="2"
+                             Columns="4"
+                             Margin="5">
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 36"/>
+                        <TextBox x:Name="Size36TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 37"/>
+                        <TextBox x:Name="Size37TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 38"/>
+                        <TextBox x:Name="Size38TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 39"/>
+                        <TextBox x:Name="Size39TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 40"/>
+                        <TextBox x:Name="Size40TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 41"/>
+                        <TextBox x:Name="Size41TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 42"/>
+                        <TextBox x:Name="Size42TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 43"/>
+                        <TextBox x:Name="Size43TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 44"/>
+                        <TextBox x:Name="Size44TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 45"/>
+                        <TextBox x:Name="Size45TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="5">
+                        <TextBlock Text="Размер 46"/>
+                        <TextBox x:Name="Size46TextBox" Text="0" Height="30"/>
+                    </StackPanel>
+                </UniformGrid>
+
+            </Grid>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,15,0,0">
+
+            <Button Content="Сохранить"
+                    Width="130"
+                    Height="40"
+                    Margin="5"
+                    Background="#00FA9A"
+                    FontWeight="Bold"
+                    Click="SaveButton_Click"/>
+
+            <Button Content="Отмена"
+                    Width="110"
+                    Height="40"
+                    Margin="5"
+                    Click="CancelButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

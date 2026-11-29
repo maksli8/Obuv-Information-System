@@ -1,0 +1,103 @@
+﻿<Window x:Class="ObuvCompanyApp.MainWindow"
+        Icon="pack://application:,,,/Resources/Icon.ico"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ООО «Обувь» — Вход в систему"
+        Height="600"
+        Width="950"
+        MinHeight="550"
+        MinWidth="800"
+        WindowStartupLocation="CenterScreen"
+        Background="#FFFFFF"
+        FontFamily="Times New Roman">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.1*"/>
+            <ColumnDefinition Width="1.3*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Левая панель -->
+        <Border Grid.Column="0"
+                Background="#7FFF00">
+
+            <StackPanel VerticalAlignment="Center"
+                        Margin="45">
+
+                <TextBlock Text="ООО «ОБУВЬ»"
+                           FontSize="34"
+                           FontWeight="Bold"
+                           Foreground="#172000"/>
+
+                <TextBlock Text="Система заказа обуви"
+                           FontSize="22"
+                           Margin="0,20,0,10"
+                           Foreground="#172000"/>
+
+                <TextBlock Text="Выбирайте обувь, просматривайте каталог и управляйте заказами в одной системе."
+                           FontSize="17"
+                           TextWrapping="Wrap"
+                           Foreground="#263000"/>
+
+            </StackPanel>
+        </Border>
+
+        <!-- Правая панель -->
+        <Grid Grid.Column="1"
+              Background="#FFFFFF">
+
+            <StackPanel Width="350"
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Center">
+
+                <TextBlock Text="Вход в систему"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           Margin="0,0,0,10"
+                           Foreground="#222222"/>
+
+                <TextBlock Text="Введите свои учётные данные"
+                           FontSize="16"
+                           Foreground="#777777"
+                           Margin="0,0,0,30"/>
+
+                <TextBlock Text="Логин"
+                           FontSize="17"
+                           Margin="0,0,0,7"/>
+
+                <TextBox x:Name="LoginTextBox"
+                         Height="42"
+                         FontSize="17"
+                         Padding="10"
+                         Margin="0,0,0,20"/>
+
+                <TextBlock Text="Пароль"
+                           FontSize="17"
+                           Margin="0,0,0,7"/>
+
+                <PasswordBox x:Name="PasswordInput"
+                             Height="42"
+                             FontSize="17"
+                             Padding="10"
+                             Margin="0,0,0,25"/>
+
+                <Button Content="Продолжить как гость"
+                        Click="GuestButton_Click"
+                        Height="45"
+                        Margin="0,0,0,5"
+                        FontSize="17"
+                        Background="#7FFF00"
+                        BorderThickness="0"/>
+
+                <Button Content="Войти"
+                        Click="LoginButton_Click"
+                        Height="45"
+                        FontSize="18"
+                        Background="#00FA9A"
+                        BorderThickness="0"
+                        Margin="0,0,0,12"/>
+
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
